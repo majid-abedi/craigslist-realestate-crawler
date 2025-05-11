@@ -1,0 +1,30 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS generated files
+.DS_Store
+__MACOSX/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Log files and databases
+*.log
+*.db
+
+# Environment files
+.env
+
+# Output files
+*.csv
+*.json
+
+# Python egg files
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
